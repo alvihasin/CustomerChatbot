@@ -1,6 +1,6 @@
 # AI Customer Chatbot
 
-A professional-looking AI customer chatbot web page built with HTML, CSS, and JavaScript.
+A professional-looking AI customer chatbot built with HTML, CSS, and JavaScript.
 
 ## Features
 - Modern responsive chatbot interface
