@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Elite Customer Chatbot</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <main class="page-shell">
+      <section class="hero-card">
+        <div class="hero-copy">
+          <p class="eyebrow">AI Support Experience</p>
+          <h1>Meet your intelligent customer assistant.</h1>
+          <p class="hero-text">
+            A polished, professional chatbot experience crafted for modern
+            businesses, support teams, and customer engagement.
+          </p>
+          <div class="hero-badges">
+            <span>24/7 help</span>
+            <span>Smart replies</span>
+            <span>Modern UI</span>
+          </div>
+        </div>
+
+        <div class="chat-card">
+          <div class="chat-header">
+            <div class="avatar">AI</div>
+            <div>
+              <h2>Customer Support</h2>
+              <p>Always ready to assist</p>
+            </div>
+          </div>
+
+          <div class="chat-body" id="chatBody"></div>
+
+          <div class="quick-actions">
+            <button class="chip" data-prompt="What services do you offer?">Services</button>
+            <button class="chip" data-prompt="Tell me about your company.">About us</button>
+            <button class="chip" data-prompt="How can I contact support?">Support</button>
+          </div>
+
+          <form class="chat-input-row" id="chatForm">
+            <input
+              id="userInput"
+              type="text"
+              placeholder="Ask anything..."
+              autocomplete="off"
+              required
+            />
+            <button type="submit">Send</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

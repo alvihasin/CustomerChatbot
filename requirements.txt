@@ -1,0 +1,2 @@
+# Python dependencies for the chatbot backend
+Flask==3.0.3

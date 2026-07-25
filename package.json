@@ -1,0 +1,9 @@
+{
+  "name": "ai-customer-chatbot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Professional AI customer chatbot web interface",
+  "scripts": {
+    "start": "npx http-server . -p 8000"
+  }
+}
